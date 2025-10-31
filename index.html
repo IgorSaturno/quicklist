@@ -1,18 +1,49 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>QuickList</title>
-</head>
-<body>
-    <scropt type="module" src="scripts.js"></script>
-</body>
+  </head>
+  <body>
+    <header>
+      <img src="./assets/logo.png" alt="QuickList Logo" />
+    </header>
+    <main>
+      <div class="container">
+        <a href="#" class="back-button link">
+          <img src="./assets/icons/arrow-left.svg" alt="Voltar" />
+        </a>
+        <h1 class="title">Compras da semana</h1>
+        <form id="add-item-form">
+          <input
+            id="item-input"
+            type="text"
+            placeholder="Adicione um novo item"
+          />
+
+          <button type="submit" class="add-button">Adicionar um item</button>
+        </form>
+        <ul id="item-list" class="item-list"></ul>
+      </div>
+    </main>
+    <div id="toast-alert" class="toast-alert">
+      <div class="toast-icon-wrapper">
+        <span class="toast-icon">!</span>
+      </div>
+      <p class="toast-message">O item foi removido da lista</p>
+      <button type="button" class="toast-close" aria-label="Fechar">
+        <span>×</span>
+      </button>
+    </div>
+
+    <script type="module" src="scripts.js"></script>
+  </body>
 </html>
